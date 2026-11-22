@@ -9,6 +9,32 @@
   publish = "."
   command = ""
 
+# Compatibilidad con enlaces antiguos que apuntan a páginas en la raíz.
+[[redirects]]
+  from = "/catalogo.html"
+  to = "/html/catalogo.html"
+  status = 301
+
+[[redirects]]
+  from = "/producto.html"
+  to = "/html/producto.html"
+  status = 301
+
+[[redirects]]
+  from = "/carrito.html"
+  to = "/html/carrito.html"
+  status = 301
+
+[[redirects]]
+  from = "/nosotros.html"
+  to = "/html/nosotros.html"
+  status = 301
+
+[[redirects]]
+  from = "/contacto.html"
+  to = "/html/contacto.html"
+  status = 301
+
 # Las imágenes, la librería GSAP y las fuentes casi nunca cambian:
 # le decimos al navegador que las guarde por un año (más velocidad en Lighthouse).
 [[headers]]
